@@ -1,0 +1,46 @@
+---
+title: Heavy turret mounts
+covers:
+  - Content/Data/CubeBlocks_HeavyTurretMounts.sbc
+  - Content/Models/Cubes/large/*.mwm
+---
+
+# Heavy turret mounts
+
+Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family: the same side framing, trough, deck seams and conveyor port. Look frozen by the owner on 2026-12-25.
+
+![Both mounts](heavy-turret-mounts/both.jpg)
+![5x5 underside](heavy-turret-mounts/5x5-underside.jpg)
+
+## Sources
+
+Outside git, in `C:\Users\blayl\source\reference\GVK_Weapons\heavy-turret-mount-5x5\`:
+- `heavy-turret-mount-5x5-export.blend` and `heavy-turret-mount-3x3-export.blend`: the models as exported.
+- `export/`: the retired build scripts, plus the check scripts.
+- `concept/`: the owner's concept picture for the 5x5 deck.
+
+Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block definitions are kept by hand.
+
+## Decisions
+
+- **Sides:** braces run at 45 degrees and are 479 mm wide on both sizes. That is 35% wider than Keen's Structural Platform braces, so the mounts look tougher (owner). The 5x5 gets more bays, never stretched ones.
+- **Troughs:** 35 mm deep on both sizes, with painted walls and dark floors. The 5x5 adds a second trough round the port, wide enough that a 1x1 block on the port doesn't overhang it.
+- **5x5 top:** 12 tie-down loops on the edge, over the brace joints; yellow corner marks that frame a centred 3x3 turret; two access panels that are seam lines, hinges and a handle. The loops are decoration.
+- **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
+- **No label text:** the owner turned down "TURRET INTERFACE".
+- **Cost and health:** 125 steel plates and 50 metal grids a cell plus conveyor parts, 15,590 health a cell against 16,500 for vanilla heavy armor. Both sizes cost the same per cell. They take full damage (owner, 2026-12-25).
+
+## Values that matter
+
+| | 3x3x1 | 5x5x1 |
+| --- | --- | --- |
+| Triangles, near model | 8,945 | 20,628 |
+| Triangles, distance models | 5,672 / 3,492 / 1,332 | 9,943 / 4,296 / 3,721 |
+| Conveyor ports | top and bottom centre | top and bottom centre |
+| Collision | one box | one box |
+
+## Known limits
+
+- The 5x5's farthest model keeps most of its triangles. Thinning it by script removes the side braces, and merging flat faces saves about 20 triangles.
+- The 5x5's distance models have two overlaps of 152 square millimetres each on the top deck, too small to see at their distance.
+- The second build stage is an open frame, so you can see through it.

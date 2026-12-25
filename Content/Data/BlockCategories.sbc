@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <CategoryClasses>
+        <!-- Vanilla tab: the game merges these ItemIds into the vanilla category of the same Name. One icon; scroll it for the other size -->
+        <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+            <Id>
+                <TypeId>GuiBlockCategoryDefinition</TypeId>
+                <SubtypeId />
+            </Id>
+            <DisplayName>DisplayName_Category_LargeBlocks</DisplayName>
+            <Name>Section1_Position1_LargeBlocks</Name>
+            <StrictSearch>true</StrictSearch>
+            <ItemIds>
+                <string>Conveyor/GVK_HeavyTurretMount_3x3x1</string>
+            </ItemIds>
+        </Category>
+    </CategoryClasses>
+</Definitions>

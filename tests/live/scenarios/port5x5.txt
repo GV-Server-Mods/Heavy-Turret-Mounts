@@ -1,0 +1,15 @@
+# the mount stands on its corner cell: @2,1,2 is over the port, @0,1,0 over a corner. A grid needs power before its conveyors connect.
+build m Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeBlockSmallContainer@2,1,2 LargeBlockSmallContainer@2,-1,2 LargeBlockSmallContainer@0,1,0 LargeBlockBatteryBlock@2,1,0 noplate
+expect m blocks=5
+until m/Battery working=true within=5
+until m/@2,1,2 connected:m/@2,-1,2=true within=5
+expect m/@2,1,2 connected:m/@0,1,0=false
+set m/@2,1,2 item:Ore/Iron=100
+expect m/@2,-1,2 item:Ore/Iron=0
+transfer m/@2,1,2 m/@2,-1,2 Ore/Iron 40
+expect m/@2,-1,2 item:Ore/Iron=40
+expect m/@0,1,0 item:Ore/Iron=0
+build half5x5 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 noplate built=20
+expect half5x5 blocks=1
+build most5x5 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 noplate built=50
+expect most5x5 blocks=1

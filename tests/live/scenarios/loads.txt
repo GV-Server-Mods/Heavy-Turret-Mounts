@@ -1,0 +1,5 @@
+# stk loads without errors, and each of its blocks can be built and runs.
+expect world def.errors=none
+build large GVK_HeavyTurretMount_5x5x1 GVK_HeavyTurretMount_3x3x1
+expect large exists=true
+wait 3

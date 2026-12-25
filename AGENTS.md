@@ -1,0 +1,40 @@
+# Heavy Turret Mounts
+
+Public mod with the 3x3x1 and 5x5x1 heavy turret mounts. It has no scripts and no dependencies.
+
+## Agent skills
+
+### Required skills
+
+Load skills with the Skill tool before you read or edit what they cover, in every task, follow-ups included.
+
+Baseline, loaded first for any task here (skip it for typos, README, CI or git housekeeping):
+- `se-dev-kharak`: GVK server context, naming and the owner's workflow.
+
+Triggers, loaded only when your task hits them:
+- When you work on models or block icons, load `se-dev-blender`.
+- When you write player-facing text (README, Workshop description, block descriptions), load `elements-of-style`.
+- When you edit AGENTS.md or CLAUDE.md, load `writing-for-agents`.
+
+### Issue tracker
+
+Issues live on the hub tracker, GV-Server-Mods/GVK-Settings (`gh issue ... -R GV-Server-Mods/GVK-Settings`).
+
+## Shared ids with GVK_Weapons
+
+GVK_Weapons, Kharak's weapons mod, also has `GVK_HeavyTurretMount_3x3x1`. The ids match on purpose, so blueprints move between Kharak and public worlds; a world loads one mod or the other.
+
+- **Values differ:** Kharak's block takes half damage (`GeneralDamageMultiplier` 0.5). The public blocks take full damage (owner, 2026-12-25), which makes them about as tough as vanilla heavy armor.
+- **Parts are vanilla:** Kharak adds its own parts through ModAdjuster.
+
+## Models
+
+The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.blend` files named in `Docs/design/heavy-turret-mounts.md` by hand or with a script; the builders that made them are retired.
+
+## Tests
+
+`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, and pass items between the top and bottom ports only.
+
+## Design and reference files
+
+One design doc per item in `Docs/design/`, rewritten as the item changes, with 1 to 3 hero shots. Work files and review renders stay outside git. Full rule: `~/.agents/AGENTS.md` §7.

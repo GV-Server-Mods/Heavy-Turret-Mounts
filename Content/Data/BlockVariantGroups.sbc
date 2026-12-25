@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <BlockVariantGroups>
+        <BlockVariantGroup>
+            <Id Type="MyObjectBuilder_BlockVariantGroup" Subtype="GVK_HeavyTurretMounts" />
+            <Icon>Textures\GUI\Icons\Cubes\GVK_HeavyTurretMount_3x3x1.dds</Icon>
+            <DisplayName>Heavy Turret Mounts</DisplayName>
+            <Description>Armored bases for heavy turrets, with conveyor ports on the top and bottom.</Description>
+            <Blocks>
+                <Block Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_3x3x1" />
+                <Block Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_5x5x1" />
+            </Blocks>
+        </BlockVariantGroup>
+    </BlockVariantGroups>
+</Definitions>

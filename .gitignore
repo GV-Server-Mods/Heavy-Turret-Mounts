@@ -1,0 +1,47 @@
+# Visual Studio / VS Code
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/*
+!.vscode/tasks.json
+
+# Build outputs
+bin/
+obj/
+[Tt]emp/
+
+# MDK2
+.mdk/
+mdk.local.ini
+mdk.paths.props
+CorePartsReferences/
+
+# IDE / Agent configurations
+.claude/
+.gemini/
+.idea/
+
+# OS / Tool metadata
+Thumbs.db
+desktop.ini
+*.DS_Store
+*.bak
+*.tmp
+*.orig
+
+# Node / Scratch
+node_modules/
+npm-debug.log*
+__pycache__/
+*.pyc
+scratch/
+
+# Blender backups
+*.blend1
+# Checkpoints saved before risky model edits (local only)
+*_before_*.blend
+# Blender verification renders (local only)
+Source/*/renders/
+setk.local.props
