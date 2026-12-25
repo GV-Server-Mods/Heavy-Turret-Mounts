@@ -24,7 +24,7 @@ Issues live on the hub tracker, GV-Server-Mods/GVK-Settings (`gh issue ... -R GV
 
 GVK_Weapons, Kharak's weapons mod, also has `GVK_HeavyTurretMount_3x3x1`. The ids match on purpose, so blueprints move between Kharak and public worlds; a world loads one mod or the other.
 
-- **Values differ:** Kharak's block takes half damage (`GeneralDamageMultiplier` 0.5). The public blocks take full damage (owner, 2026-12-25), which makes them about as tough as vanilla heavy armor.
+- **Values differ:** Kharak's block takes half damage (`GeneralDamageMultiplier` 0.5). The public blocks take full damage and have their own parts, build time and grind time, set between vanilla heavy armor and the Structural Platform conveyor (owner, 2026-12-25). Keep these out of GVK_Weapons.
 - **Parts are vanilla:** Kharak adds its own parts through ModAdjuster.
 
 ## Models

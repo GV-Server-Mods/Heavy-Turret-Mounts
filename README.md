@@ -2,16 +2,16 @@
 
 Two armored bases for large-grid turrets, 3x3 and 5x5, each one block high, with a large conveyor port on the top and one on the bottom. A turret with a port in the middle of its base connects straight to the mount.
 
-| Block | Health | Steel plates | Weld time |
+| Block | Health | Steel plates | Weld time (basic welder) |
 | --- | --- | --- | --- |
-| Heavy Turret Mount 3x3 | 140,310 | 1,125 | 187 s |
-| Heavy Turret Mount 5x5 | 389,750 | 3,125 | 519 s |
+| Heavy Turret Mount 3x3 | 75,600 | 650 | 54 s |
+| Heavy Turret Mount 5x5 | 205,000 | 1,800 | 150 s |
 
 Both sizes share one icon in the G-menu's Large Blocks tab; scroll on it to change size.
 
 ## Philosophy
 
-- **Tough as armor.** Each cell costs about what a vanilla heavy armor block does, and has about its health.
+- **Tough, but still a frame.** Each cell has about half the health of vanilla heavy armor and four times that of the Structural Platform. A mount stops passing items once it loses about 43% of its health.
 - **Vanilla parts.** Any world already has the components, and the models use the game's own textures, so paint and skins work.
 - **Nothing replaced.** The mod adds two blocks and changes none.
 

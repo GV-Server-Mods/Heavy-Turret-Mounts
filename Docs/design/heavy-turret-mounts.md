@@ -28,7 +28,7 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 - **5x5 top:** 12 tie-down loops on the edge, over the brace joints; yellow corner marks that frame a centred 3x3 turret; two access panels that are seam lines, hinges and a handle. The loops are decoration.
 - **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
 - **No label text:** the owner turned down "TURRET INTERFACE".
-- **Cost and health:** 125 steel plates and 50 metal grids a cell plus conveyor parts, 15,590 health a cell against 16,500 for vanilla heavy armor. Both sizes cost the same per cell. They take full damage (owner, 2026-12-25).
+- **Health and grinding:** a balance between heavy armor and Keen's Structural Platform conveyor (owner, 2026-12-25: the first version, with Kharak's parts list, "takes way too long to grind down to non-functional"). Half the plates go on first, then the grids and conveyor parts, then the other half. The block stops working when that outer half is gone. The game uses one health line for grinding and damage, so half the steel guards the conveyor under fire, and the grind time comes from `BuildTimeSeconds` and `DisassembleRatio`. Conveyor parts match Keen's platform conveyor, since each mount carries one line. They take full damage.
 
 ## Values that matter
 
@@ -38,6 +38,12 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 | Triangles, distance models | 5,672 / 3,492 / 1,332 | 9,943 / 4,296 / 3,721 |
 | Conveyor ports | top and bottom centre | top and bottom centre |
 | Collision | one box | one box |
+
+| | 3x3x1 | 5x5x1 | Keen's 5x5 platform conveyor |
+| --- | --- | --- | --- |
+| Health | 75,600 | 205,000 | 52,500 |
+| Damage that stops it | 32,530 | 90,030 | 10,030 |
+| Basic grinder at 1x, to stop it / to remove it | 17 s / 41 s | 49 s / 113 s | 5 s / 25 s |
 
 ## Known limits
 

@@ -10,7 +10,7 @@ Both share one icon in the G-menu's Large Blocks tab. Scroll on it to change siz
 [h2]What they do[/h2]
 [list]
 [*][b]Feed the turret.[/b] Each mount has a large conveyor port on the top and one on the bottom. A turret with a port in the middle of its base connects straight to it.
-[*][b]Take hits.[/b] Each cell costs about as much as a heavy armor block and has about as much health.
+[*][b]Take hits.[/b] Each cell has about half the health of a heavy armor block and four times that of a Structural Platform.
 [*][b]Attach anywhere.[/b] All six sides take other blocks, and the mounts are airtight.
 [*][b]Take paint.[/b] They use the game's own textures, so colors and skins work.
 [/list]

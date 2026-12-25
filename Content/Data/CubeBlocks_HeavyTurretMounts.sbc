@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-    <!-- Both sizes cost the same per cell, about what vanilla heavy armor does. GVK_Weapons carries these ids with Kharak's values: load one mod or the other. -->
+    <!-- Between vanilla heavy armor and the Structural Platform: half the armor's health, and the block stops working once the outer plates are off.
+         GVK_Weapons carries the 3x3 id with Kharak's own values: load one mod or the other. -->
     <CubeBlocks>
         <Definition>
             <Id>
@@ -16,15 +17,15 @@
             <ModelOffset x="0" y="0" z="0" />
             <Model>Models\Cubes\large\GVK_HeavyTurretMount_3x3x1.mwm</Model>
             <Components>
-                <Component Subtype="Construction" Count="180" />
-                <Component Subtype="SmallTube" Count="180" />
-                <Component Subtype="Motor" Count="54" />
-                <Component Subtype="Construction" Count="90" />
-                <Component Subtype="InteriorPlate" Count="90" />
-                <Component Subtype="MetalGrid" Count="450" />
-                <Component Subtype="SteelPlate" Count="1125" />
+                <Component Subtype="SteelPlate" Count="325" />
+                <Component Subtype="MetalGrid" Count="270" />
+                <Component Subtype="Construction" Count="40" />
+                <Component Subtype="SmallTube" Count="20" />
+                <Component Subtype="Motor" Count="10" />
+                <Component Subtype="Construction" Count="20" />
+                <Component Subtype="SteelPlate" Count="325" />
             </Components>
-            <CriticalComponent Subtype="Motor" Index="0" />
+            <CriticalComponent Subtype="Construction" Index="1" />
             <MountPoints>
                 <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="3" Default="true" />
                 <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="3" />
@@ -42,8 +43,8 @@
             <MirroringY>Z</MirroringY>
             <MirroringZ>Y</MirroringZ>
             <EdgeType>Heavy</EdgeType>
-            <BuildTimeSeconds>187</BuildTimeSeconds>
-            <DisassembleRatio>2.5</DisassembleRatio>
+            <BuildTimeSeconds>54</BuildTimeSeconds>
+            <DisassembleRatio>1.5</DisassembleRatio>
             <PCU>10</PCU>
             <IsAirTight>true</IsAirTight>
         </Definition>
@@ -61,15 +62,15 @@
             <ModelOffset x="0" y="0" z="0" />
             <Model>Models\Cubes\large\GVK_HeavyTurretMount_5x5x1.mwm</Model>
             <Components>
-                <Component Subtype="Construction" Count="500" />
-                <Component Subtype="SmallTube" Count="500" />
-                <Component Subtype="Motor" Count="150" />
-                <Component Subtype="Construction" Count="250" />
-                <Component Subtype="InteriorPlate" Count="250" />
-                <Component Subtype="MetalGrid" Count="1250" />
-                <Component Subtype="SteelPlate" Count="3125" />
+                <Component Subtype="SteelPlate" Count="900" />
+                <Component Subtype="MetalGrid" Count="750" />
+                <Component Subtype="Construction" Count="40" />
+                <Component Subtype="SmallTube" Count="20" />
+                <Component Subtype="Motor" Count="10" />
+                <Component Subtype="Construction" Count="20" />
+                <Component Subtype="SteelPlate" Count="900" />
             </Components>
-            <CriticalComponent Subtype="Motor" Index="0" />
+            <CriticalComponent Subtype="Construction" Index="1" />
             <MountPoints>
                 <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="5" EndY="5" Default="true" />
                 <MountPoint Side="Top" StartX="0" StartY="0" EndX="5" EndY="5" />
@@ -87,8 +88,8 @@
             <MirroringY>Z</MirroringY>
             <MirroringZ>Y</MirroringZ>
             <EdgeType>Heavy</EdgeType>
-            <BuildTimeSeconds>519</BuildTimeSeconds>
-            <DisassembleRatio>2.5</DisassembleRatio>
+            <BuildTimeSeconds>150</BuildTimeSeconds>
+            <DisassembleRatio>1.5</DisassembleRatio>
             <PCU>10</PCU>
             <IsAirTight>true</IsAirTight>
         </Definition>
