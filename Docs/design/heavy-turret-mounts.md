@@ -28,7 +28,8 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 - **5x5 top:** 12 tie-down loops on the edge, over the brace joints; yellow corner marks that frame a centred 3x3 turret; two access panels that are seam lines, hinges and a handle. The loops are decoration.
 - **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
 - **No label text:** the owner turned down "TURRET INTERFACE".
-- **Health and grinding:** a balance between heavy armor and Keen's Structural Platform conveyor (owner, 2026-12-25: the first version, with Kharak's parts list, "takes way too long to grind down to non-functional"). Half the plates go on first, then the grids and conveyor parts, then the other half. The block stops working when that outer half is gone. The game uses one health line for grinding and damage, so half the steel guards the conveyor under fire, and the grind time comes from `BuildTimeSeconds` and `DisassembleRatio`. Conveyor parts match Keen's platform conveyor, since each mount carries one line. They take full damage.
+- **Health:** the same as the vanilla heavy armor that would fill the space, one block of it swapped for a conveyor (owner, 2026-12-25: "tough as the same volume of heavy armor blocks", "one of them being conveyor"). The parts are exactly those blocks' parts, and `DeformationRatio` is heavy armor's 0.4, so crashes bend it no more than armor. They take full damage.
+- **Grinding:** quick, because Kharak's parts order and times took "way too long to grind down to non-functional" (owner, 2026-12-25). Half the plates go on after the conveyor parts, and the block stops working when they are off. The game uses one health line for grinding and damage, so that half also guards the conveyor under fire. Grind time comes from `BuildTimeSeconds` and `DisassembleRatio`, whatever the health.
 
 ## Values that matter
 
@@ -41,9 +42,9 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 
 | | 3x3x1 | 5x5x1 | Keen's 5x5 platform conveyor |
 | --- | --- | --- | --- |
-| Health | 75,600 | 205,000 | 52,500 |
-| Damage that stops it | 32,530 | 90,030 | 10,030 |
-| Basic grinder at 1x, to stop it / to remove it | 17 s / 41 s | 49 s / 113 s | 5 s / 25 s |
+| Health | 133,740 | 397,740 | 52,500 |
+| Damage that stops it | 60,040 | 180,040 | 10,030 |
+| Basic grinder at 1x, to stop it / to remove it | 18 s / 41 s | 51 s / 113 s | 5 s / 25 s |
 
 ## Known limits
 
