@@ -42,4 +42,4 @@ The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.
 
 ## Design and reference files
 
-One design doc per item in `Docs/design/`, rewritten as the item changes, with 1 to 3 hero shots. Work files and review renders stay outside git. Full rule: `~/.agents/AGENTS.md` §7.
+One design doc per item in `Docs/design/`, rewritten as the item changes, with 1 to 3 hero shots. Commit each model's finished `.blend` in `Source/HeavyTurretMounts/` in the same pull request as the model (owner, 2026-12-26); this repo is public, so check it for packed images first. Other work files and review renders stay outside git. Full rule: `~/.agents/AGENTS.md` §7.

@@ -19,8 +19,10 @@ Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family
 
 ## Sources
 
+In `Source/HeavyTurretMounts/`:
+- `heavy-turret-mount-5x5.blend` and `heavy-turret-mount-3x3.blend`: the models as exported.
+
 Outside git, in `C:\Users\blayl\source\reference\GVK_Weapons\heavy-turret-mount-5x5\`:
-- `heavy-turret-mount-5x5-export.blend` and `heavy-turret-mount-3x3-export.blend`: the models as exported.
 - `export/`: the retired build scripts, plus the check scripts.
 - `concept/`: the owner's concept picture for the 5x5 deck.
 
