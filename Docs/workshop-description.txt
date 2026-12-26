@@ -24,7 +24,7 @@ The tie-down loops are decoration.
 
 [h2]Questions[/h2]
 [list]
-[*][b]Are there ports on the sides?[/b] No, only on the top and bottom.
+[*][b]Will you add a version with more conveyor ports?[/b] No. The ports are on the top and bottom only, and that won't change.
 [*][b]Is there a small-grid version?[/b] No.
 [*][b]Is it stronger than plain heavy armor?[/b] It costs about the same and has about the same total health, but it is one block. Fire at one spot has to wear down the whole mount, not one armor cube. When the mount does break, the whole base goes at once.
 [*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. It starts to smoke at the same moment. Weld it back up and it works again.
