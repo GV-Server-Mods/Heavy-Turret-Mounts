@@ -23,7 +23,7 @@ The mod needs no other mod. With WeaponCore loaded, one small script tells it to
 
 ## Reuploads
 
-Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first; you need my permission.
+Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first.
 
 ## Folder map
 

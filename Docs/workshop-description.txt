@@ -30,6 +30,6 @@ The mod needs no other mod or DLC. It adds two blocks and changes nothing else. 
 
 To change the cost, health or anything else, use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356]ModAdjusterV2[/url]. The block IDs are Conveyor/GVK_HeavyTurretMount_3x3x1 and Conveyor/GVK_HeavyTurretMount_5x5x1.
 [h2]Reuploads[/h2]
-Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first; you need my permission. ModAdjusterV2 covers tweaks without one.
+Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first. ModAdjusterV2 covers tweaks without one.
 [h2]Credits[/h2]
 Made by Mike Dude, with help from AI tools on the modeling, code and translations. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.
