@@ -1,17 +1,14 @@
 Two armored turret bases for large grids, 3x3 and 5x5, with the conveyor line running through the middle.
-
 [h2]Why use one?[/h2]
 A turret is only as good as the block under it. An ordinary conveyor block stops working after about 450 damage, and then the turret runs dry or breaks off the ship. Many builders put an assembler under the turret instead, because it carries ammo and is tougher, but it stops after about 2,000.
 
 These mounts are built for the job. They give the turret a solid surface that won't break off easily, and they keep it fed much longer: the 3x3 takes about 90,000 damage before it stops passing ammo, and the 5x5 about 270,000. You can leave the assemblers in the factory.
-
 [h2]Blocks[/h2]
 [list]
 [*][b]Heavy Turret Mount 3x3[/b]: 3x3x1 blocks, 1,200 steel plates and 400 metal grids, 26.9 t.
 [*][b]Heavy Turret Mount 5x5[/b]: 5x5x1 blocks, 3,600 steel plates and 1,200 metal grids, 79.7 t, with tie-down loops, access panels and corner marks that frame a 3x3 turret.
 [/list]
 Both are fully integrated with vanilla features: build stages, LODs on the finished block and every build stage, block variant groups, G-menu categories, assembler recipes, progression research, block limits, damage effects, paint and skins.
-
 [h2]What they do[/h2]
 [list]
 [*][b]Feed the turret.[/b] Each mount has a large conveyor port on the top and one on the bottom. Every 3x3 turret in the game connects straight to it: Gatling, Rocket, Assault Cannon and Artillery, and their DLC versions. So does any modded turret with a large port in the middle of its base.
@@ -19,7 +16,6 @@ Both are fully integrated with vanilla features: build stages, LODs on the finis
 [*][b]Attach anywhere.[/b] All six sides take other blocks, and the mounts are airtight.
 [*][b]Speak your language.[/b] The block names and descriptions follow the game's language setting. If a translation reads badly, tell me and I'll fix it.
 [/list]
-
 [h2]Questions[/h2]
 [list]
 [*][b]Will you add a version with more conveyor ports?[/b] No. The ports are on the top and bottom only, and that won't change.
@@ -27,16 +23,13 @@ Both are fully integrated with vanilla features: build stages, LODs on the finis
 [*][b]Is it stronger than plain heavy armor?[/b] It costs about the same and has about the same total health, but it is one block. Fire at one spot has to wear down the whole mount, not one armor cube. When the mount does break, the whole base goes at once.
 [*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. It starts to smoke at the same moment.
 [/list]
-
 [h2]For server owners[/h2]
 I made these for the GV: Deserts of Kharak server first and foremost, and figured other servers would like to use them too.
 
 The mod needs no other mod or DLC. It adds two blocks and changes nothing else. Both count toward the Conveyor Blocks limit if your world uses block limits. If you run WeaponCore, its guns treat the mounts as heavy armor.
 
 To change the cost, health or anything else, use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356]ModAdjusterV2[/url]. The block IDs are Conveyor/GVK_HeavyTurretMount_3x3x1 and Conveyor/GVK_HeavyTurretMount_5x5x1.
-
 [h2]Reuploads[/h2]
 Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first; you need my permission. ModAdjusterV2 covers tweaks without one.
-
 [h2]Credits[/h2]
 Made by Mike Dude, with help from AI tools on the modeling, code and translations. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.
