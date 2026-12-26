@@ -1,0 +1,33 @@
+# every vanilla 3x3 turret, centred on either mount, connects to a container under it. The Workshop page promises this.
+build t30 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/LargeCalibreTurret@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+0,60,0 noplate pin
+build t31 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/LargeBlockMediumCalibreTurret@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+40,60,0 noplate pin
+build t32 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeGatlingTurret/@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+80,60,0 noplate pin
+build t33 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+120,60,0 noplate pin
+build t34 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/LargeCalibreTurretType2@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+160,60,0 noplate pin
+build t35 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/LargeBlockMediumCalibreTurretType2@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+200,60,0 noplate pin
+build t36 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeMissileTurret/LargeMissileTurretReskin@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+240,60,0 noplate pin
+build t37 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeGatlingTurret/LargeGatlingTurretReskin@0,1,0 LargeBlockSmallContainer@1,-1,1 LargeBlockBatteryBlock@0,-1,0 at=here+280,60,0 noplate pin
+build t50 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/LargeCalibreTurret@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+320,60,0 noplate pin
+build t51 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/LargeBlockMediumCalibreTurret@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+360,60,0 noplate pin
+build t52 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeGatlingTurret/@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+400,60,0 noplate pin
+build t53 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+440,60,0 noplate pin
+build t54 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/LargeCalibreTurretType2@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+480,60,0 noplate pin
+build t55 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/LargeBlockMediumCalibreTurretType2@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+520,60,0 noplate pin
+build t56 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeMissileTurret/LargeMissileTurretReskin@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+560,60,0 noplate pin
+build t57 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeGatlingTurret/LargeGatlingTurretReskin@1,1,1 LargeBlockSmallContainer@2,-1,2 LargeBlockBatteryBlock@0,-1,0 at=here+600,60,0 noplate pin
+until t30/@1,-1,1 connected:t30/@0,1,0=true within=5
+until t31/@1,-1,1 connected:t31/@0,1,0=true within=5
+until t32/@1,-1,1 connected:t32/@0,1,0=true within=5
+until t33/@1,-1,1 connected:t33/@0,1,0=true within=5
+until t34/@1,-1,1 connected:t34/@0,1,0=true within=5
+until t35/@1,-1,1 connected:t35/@0,1,0=true within=5
+until t36/@1,-1,1 connected:t36/@0,1,0=true within=5
+until t37/@1,-1,1 connected:t37/@0,1,0=true within=5
+until t50/@2,-1,2 connected:t50/@1,1,1=true within=5
+until t51/@2,-1,2 connected:t51/@1,1,1=true within=5
+until t52/@2,-1,2 connected:t52/@1,1,1=true within=5
+until t53/@2,-1,2 connected:t53/@1,1,1=true within=5
+until t54/@2,-1,2 connected:t54/@1,1,1=true within=5
+until t55/@2,-1,2 connected:t55/@1,1,1=true within=5
+until t56/@2,-1,2 connected:t56/@1,1,1=true within=5
+until t57/@2,-1,2 connected:t57/@1,1,1=true within=5
