@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <!-- Progression worlds: building any cargo container (group 24) unlocks the mounts, as it does Keen's conveyors -->
+    <ResearchBlocks>
+        <ResearchBlock xsi:type="ResearchBlock">
+            <Id Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_3x3x1" />
+            <UnlockedByGroups>
+                <GroupSubtype>24</GroupSubtype>
+            </UnlockedByGroups>
+        </ResearchBlock>
+        <ResearchBlock xsi:type="ResearchBlock">
+            <Id Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_5x5x1" />
+            <UnlockedByGroups>
+                <GroupSubtype>24</GroupSubtype>
+            </UnlockedByGroups>
+        </ResearchBlock>
+    </ResearchBlocks>
+</Definitions>

@@ -1,0 +1,7 @@
+# the G-menu home page shows the mounts at the end of the weapons row, their tabs are those of Keen's platform conveyor,
+# and in progression worlds the same group unlocks all three.
+build m GVK_HeavyTurretMount_5x5x1 GVK_HeavyTurretMount_3x3x1 LargeBlockStructural_PlatformConveyor LargeTurretControlBlock
+expect m/LargeTurretControlBlock menu.position=4,24
+expect m/LargeBlockStructural_PlatformConveyor menu.tabs=LargeBlocks,Logistics,Nonarmor,ShipStructure unlocked.by=24
+expect m/GVK_HeavyTurretMount_3x3x1 menu.position=5,24 menu.tabs=LargeBlocks,Logistics,Nonarmor,ShipStructure unlocked.by=24
+expect m/GVK_HeavyTurretMount_5x5x1 menu.position=5,24 unlocked.by=24

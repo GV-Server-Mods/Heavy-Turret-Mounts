@@ -5,7 +5,8 @@ Two armored turret bases for large grids, 3x3 and 5x5, with the conveyor line ru
 [*][b]Heavy Turret Mount 3x3[/b]: 3x3x1 blocks, 1,200 steel plates and 400 metal grids, 26.9 t.
 [*][b]Heavy Turret Mount 5x5[/b]: 5x5x1 blocks, 3,600 steel plates and 1,200 metal grids, 79.7 t, with tie-down loops, access panels and corner marks that frame a 3x3 turret.
 [/list]
-Both share one icon in the G-menu's Large Blocks tab. Scroll on it to change size.
+Both share one icon in the G-menu, next to the turrets. It is also in the Large Blocks, Non-armor, Logistics and Structure tabs. Scroll on it to change size.
+In worlds with progression, build a cargo container to unlock them, as with other conveyor blocks.
 
 [h2]What they do[/h2]
 [list]

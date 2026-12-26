@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <!-- Home page: the end of Keen's weapons row (Y 24), after the turrets and the Turret Controller (X 4). Without a position the game fills the first empty slot at the top. -->
+    <BlockPositions>
+        <BlockPosition>
+            <Name>GVK_HeavyTurretMount_3x3x1</Name>
+            <Position>
+                <X>5</X>
+                <Y>24</Y>
+            </Position>
+        </BlockPosition>
+    </BlockPositions>
+</Definitions>

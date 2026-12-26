@@ -34,7 +34,7 @@ The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.
 
 ## Tests
 
-`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, pass items between the top and bottom ports only, connect to every vanilla 3x3 turret, and stop working at the intended damage. `tests/weaponcore/setk.ini` loads the mod with WeaponCore and shoots both mounts to check they take heavy armor damage; run it after changing `WeaponCoreArmor.cs`.
+`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, pass items between the top and bottom ports only, connect to every vanilla 3x3 turret, stop working at the intended damage, and sit in the right G-menu slot and tabs. `tests/weaponcore/setk.ini` loads the mod with WeaponCore and shoots both mounts to check they take heavy armor damage; run it after changing `WeaponCoreArmor.cs`.
 
 ## Design and reference files
 
