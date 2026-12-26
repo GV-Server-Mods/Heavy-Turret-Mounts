@@ -17,11 +17,12 @@ Both sizes share one icon in the G-menu's Large Blocks tab; scroll on it to chan
 
 ## For server owners
 
-The mod has no scripts and needs no other mod. The block IDs are fixed (`Conveyor/GVK_HeavyTurretMount_3x3x1` and `Conveyor/GVK_HeavyTurretMount_5x5x1`), so ships and blueprints survive updates. A ModAdjuster patch can change cost or health.
+The mod needs no other mod. With WeaponCore loaded, one small script tells it to treat the mounts as heavy armor; without WeaponCore the script does nothing. The block IDs are fixed (`Conveyor/GVK_HeavyTurretMount_3x3x1` and `Conveyor/GVK_HeavyTurretMount_5x5x1`), so ships and blueprints survive updates. A ModAdjuster patch can change cost or health.
 
 ## Folder map
 
-- `Content/`: the mod itself, block definitions, models and icons.
+- `Content/`: the block definitions, models and icons.
+- `Source/WeaponCoreArmor.cs`: tells WeaponCore the mounts are heavy armor.
 - `Docs/`: the design doc and the Workshop description.
 - `tests/`: the setk engine tests.
 

@@ -17,7 +17,7 @@ Both share one icon in the G-menu's Large Blocks tab. Scroll on it to change siz
 The tie-down loops are decoration.
 
 [h2]For server owners[/h2]
-The mod has no scripts and needs no other mod or DLC. It adds two blocks and changes nothing else.
+The mod needs no other mod or DLC. It adds two blocks and changes nothing else. If you run WeaponCore, its guns treat the mounts as heavy armor.
 
 [h2]Credits[/h2]
 Made by Mike Dude for the GV: Deserts of Kharak server. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.

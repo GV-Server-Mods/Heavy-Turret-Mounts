@@ -1,6 +1,6 @@
 # Heavy Turret Mounts
 
-Public mod with the 3x3x1 and 5x5x1 heavy turret mounts. It has no scripts and no dependencies.
+Public mod with the 3x3x1 and 5x5x1 heavy turret mounts. It has no dependencies. Its one script, `Source/WeaponCoreArmor.cs`, tells WeaponCore the mounts are heavy armor and does nothing without WeaponCore.
 
 ## Agent skills
 
@@ -12,6 +12,7 @@ Baseline, loaded first for any task here (skip it for typos, README, CI or git h
 - `se-dev-kharak`: GVK server context, naming and the owner's workflow.
 
 Triggers, loaded only when your task hits them:
+- When you read or edit `WeaponCoreArmor.cs`, load `se-dev-mod` and `se-dev-weaponcore`.
 - When you work on models or block icons, load `se-dev-blender`.
 - When you write player-facing text (README, Workshop description, block descriptions), load `elements-of-style`.
 - When you edit AGENTS.md or CLAUDE.md, load `writing-for-agents`.
@@ -33,7 +34,7 @@ The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.
 
 ## Tests
 
-`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, and pass items between the top and bottom ports only.
+`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, and pass items between the top and bottom ports only. `tests/weaponcore/setk.ini` loads the mod together with WeaponCore; run it after changing `WeaponCoreArmor.cs`.
 
 ## Design and reference files
 
