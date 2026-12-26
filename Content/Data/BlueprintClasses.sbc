@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <!-- The assembler's Large Blocks tab: one click queues every part of a mount -->
+    <BlueprintClassEntries>
+        <Entry Class="LargeBlocks" BlueprintSubtypeId="Conveyor/GVK_HeavyTurretMount_3x3x1" />
+        <Entry Class="LargeBlocks" BlueprintSubtypeId="Conveyor/GVK_HeavyTurretMount_5x5x1" />
+    </BlueprintClassEntries>
+</Definitions>

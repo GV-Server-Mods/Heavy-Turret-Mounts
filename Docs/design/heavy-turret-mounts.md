@@ -13,6 +13,8 @@ Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family
 ![Both mounts](heavy-turret-mounts/both.jpg)
 ![5x5 underside](heavy-turret-mounts/5x5-underside.jpg)
 
+**Purpose** (owner, 2026-12-25): a reliable mounting surface that a turret doesn't break off easily, and a conveyor link that lasts, so builders need neither weak conveyor blocks nor assemblers under their turrets. Damage before each stops working: conveyor block about 450, assembler about 2,000, 3x3 mount 90,040, 5x5 mount 270,040.
+
 ## Sources
 
 Outside git, in `C:\Users\blayl\source\reference\GVK_Weapons\heavy-turret-mount-5x5\`:
@@ -34,6 +36,7 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 - **Damage effects:** smoke and sound when the block stops working, and the explosion when it is destroyed, are the ones on Keen's platform conveyor (owner, 2026-12-25).
 - **G-menu:** the end of Keen's weapons row on the home page (owner, 2026-12-25: "responsibly placed in the G menu and not just dumped at the top"), and the four tabs that list Keen's platform conveyor. Kharak also keeps its mount with the weapons.
 - **Progression:** a cargo container unlocks both, as it does Keen's conveyors.
+- **Assembler:** both are in the Large Blocks tab, so a player can queue a mount's parts at once (owner, 2026-12-25).
 - **WeaponCore:** `WeaponCoreArmor.cs` lists both blocks as heavy armor (owner, 2026-12-25). WeaponCore recognises armor by block name, and these names don't match, so a gun's heavy armor bonus or penalty would miss them. It adds no extra resistance. The script holds only the two message fields it needs, not the full CoreParts template.
 
 ## Values that matter

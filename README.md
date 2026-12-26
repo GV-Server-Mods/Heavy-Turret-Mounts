@@ -11,6 +11,7 @@ Both sizes share one icon in the G-menu, at the end of the weapons row; scroll o
 
 ## Philosophy
 
+- **A mount you can rely on.** A turret on a plain conveyor block starves or breaks off after about 450 damage, so builders use assemblers as mounts. These replace both.
 - **Tough as armor.** A mount has the parts and health of the vanilla heavy armor that would fill its space, with one block swapped for a conveyor. It stops passing items once it loses about two thirds of its health.
 - **Vanilla parts.** Any world already has the components, and the models use the game's own textures, so paint and skins work.
 - **Nothing replaced.** The mod adds two blocks and changes none.
@@ -29,6 +30,10 @@ The mod needs no other mod. With WeaponCore loaded, one small script tells it to
 ## Design docs
 
 - [Heavy turret mounts](Docs/design/heavy-turret-mounts.md)
+
+## About AI tools
+
+The design is mine: I set the look, picked and reworked the details, and decided the balance. AI tools helped me carry it out: modeling in Blender, writing the data files and the script, and testing. There are no AI-generated images or textures in the mod. It uses the game's own textures, and the pictures are in-game screenshots.
 
 ## Credits
 

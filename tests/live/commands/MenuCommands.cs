@@ -23,6 +23,8 @@ namespace HeavyTurretMounts.Tests
                 string id = ((MyDefinitionId)block.BlockDefinition).ToString().Replace("MyObjectBuilder_", "");
                 return string.Join(",", MyDefinitionManager.Static.GetCategories().Values.Where(c => c.ItemIds.Contains(id)).Select(c => c.Name.Split('_').Last()).OrderBy(n => n));
             });
+            Adds<IMyCubeBlock>("assembler.listed", "whether the assembler's Large Blocks tab lists the block's parts", block =>
+                MyDefinitionManager.Static.GetBlueprintClass("LargeBlocks").Any(b => b.Id.SubtypeName == ((MyDefinitionId)block.BlockDefinition).ToString().Replace("MyObjectBuilder_", "")));
             Adds<IMyCubeBlock>("unlocked.by", "the progression groups that unlock the block", block =>
             {
                 var research = MyDefinitionManager.Static.GetResearchBlock(block.BlockDefinition);

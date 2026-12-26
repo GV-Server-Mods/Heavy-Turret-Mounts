@@ -1,12 +1,17 @@
 Two armored turret bases for large grids, 3x3 and 5x5, with the conveyor line running through the middle.
 
+[h2]Why use one?[/h2]
+A turret is only as good as the block under it. An ordinary conveyor block stops working after about 450 damage, and then the turret runs dry or breaks off the ship. Many builders put an assembler under the turret instead, because it carries ammo and is tougher, but it stops after about 2,000.
+
+These mounts are built for the job. They give the turret a solid surface that won't break off easily, and they keep it fed much longer: the 3x3 takes about 90,000 damage before it stops passing ammo, and the 5x5 about 270,000. You can leave the assemblers in the factory.
+
 [h2]Blocks[/h2]
 [list]
 [*][b]Heavy Turret Mount 3x3[/b]: 3x3x1 blocks, 1,200 steel plates and 400 metal grids, 26.9 t.
 [*][b]Heavy Turret Mount 5x5[/b]: 5x5x1 blocks, 3,600 steel plates and 1,200 metal grids, 79.7 t, with tie-down loops, access panels and corner marks that frame a 3x3 turret.
 [/list]
 Both share one icon in the G-menu, next to the turrets. It is also in the Large Blocks, Non-armor, Logistics and Structure tabs. Scroll on it to change size.
-In worlds with progression, build a cargo container to unlock them, as with other conveyor blocks.
+In worlds with progression, build a cargo container to unlock them, as with other conveyor blocks. The assembler's Large Blocks tab lists both, so you can queue all the parts at once.
 
 [h2]What they do[/h2]
 [list]
@@ -29,6 +34,9 @@ The tie-down loops are decoration.
 
 [h2]For server owners[/h2]
 The mod needs no other mod or DLC. It adds two blocks and changes nothing else. If you run WeaponCore, its guns treat the mounts as heavy armor.
+
+[h2]About AI tools[/h2]
+The design is mine: I set the look, picked and reworked the details, and decided the balance. AI tools helped me carry it out: modeling in Blender, writing the data files and the script, and testing. There are no AI-generated images or textures in the mod. It uses the game's own textures, and the pictures are in-game screenshots.
 
 [h2]Credits[/h2]
 Made by Mike Dude for the GV: Deserts of Kharak server. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.
