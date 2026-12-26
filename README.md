@@ -36,11 +36,7 @@ Please don't reupload this mod, whole or in part. If you think you have a strong
 
 - [Heavy turret mounts](Docs/design/heavy-turret-mounts.md)
 
-## About AI tools
-
-The design is mine: I set the look, picked and reworked the details, and decided the balance. AI tools helped me carry it out: modeling in Blender, writing the data files and the script, translating the block names, and testing. There are no AI-generated images or textures in the mod. It uses the game's own textures, and the pictures are in-game screenshots.
-
 ## Credits
 
-- Models and icons: Mike Dude, for the GV: Deserts of Kharak server.
+- Made by Mike Dude for the GV: Deserts of Kharak server, with help from AI tools on the modeling, code and translations.
 - The side framing and conveyor ports are cut from Keen Software House's Structural Platform blocks.
