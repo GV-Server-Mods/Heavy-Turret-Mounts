@@ -6,7 +6,7 @@ using VRage.Game.ModAPI;
 
 namespace HeavyTurretMounts.Tests
 {
-    // Where a block sits in the G-menu and what unlocks it: only the loaded definitions know, so setk has no value for it.
+    // Where a block sits in the G-menu, what unlocks it and which block limit it counts toward: only the loaded definitions know, so setk has no value for them.
     [MySessionComponentDescriptor(MyUpdateOrder.NoUpdate)]
     public class MenuCommands : SETestKit.ModCommands
     {
@@ -29,6 +29,11 @@ namespace HeavyTurretMounts.Tests
             {
                 var research = MyDefinitionManager.Static.GetResearchBlock(block.BlockDefinition);
                 return research == null ? "none" : string.Join(",", research.UnlockedByGroups);
+            });
+            Adds<IMyCubeBlock>("limit.group", "the block-limit group the block counts toward", block =>
+            {
+                var tag = MyDefinitionManager.Static.GetCubeBlockDefinition(block.BlockDefinition).TagDefinition;
+                return tag == null ? "none" : tag.Tag;
             });
         }
     }

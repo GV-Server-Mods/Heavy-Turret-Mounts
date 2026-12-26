@@ -28,13 +28,17 @@ GVK_Weapons, Kharak's weapons mod, also has `GVK_HeavyTurretMount_3x3x1`. The id
 - **Values differ:** Kharak's block takes half damage (`GeneralDamageMultiplier` 0.5). The public blocks take full damage. Their parts are vanilla heavy armor for every cell but one, plus one vanilla conveyor; their build and grind times are short on purpose (owner, 2026-12-25). Keep these out of GVK_Weapons.
 - **Parts are vanilla:** Kharak adds its own parts through ModAdjuster.
 
+## No more scripts
+
+The owner wants this mod to run on data files (owner, 2026-12-25). `WeaponCoreArmor.cs` stays; don't add others.
+
 ## Models
 
 The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.blend` files named in `Docs/design/heavy-turret-mounts.md` by hand or with a script; the builders that made them are retired.
 
 ## Tests
 
-`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, pass items between the top and bottom ports only, connect to every vanilla 3x3 turret, stop working at the intended damage, and sit in the right G-menu slot, tabs and assembler list. `tests/weaponcore/setk.ini` loads the mod with WeaponCore and shoots both mounts to check they take heavy armor damage; run it after changing `WeaponCoreArmor.cs`.
+`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, pass items between the top and bottom ports only, connect to every vanilla 3x3 turret, stop working at the intended damage, sit in the right G-menu slot, tabs and assembler list, and count toward the conveyor block limit. It also runs `tests/Test-Names.ps1`, which reads the names in every language with the game's own code. After adding or renaming a text key, update every `.resx` in `Content/Data/Localization`. `tests/weaponcore/setk.ini` loads the mod with WeaponCore and shoots both mounts to check they take heavy armor damage; run it after changing `WeaponCoreArmor.cs`.
 
 ## Design and reference files
 

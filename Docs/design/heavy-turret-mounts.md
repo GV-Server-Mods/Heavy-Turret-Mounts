@@ -3,6 +3,8 @@ title: Heavy turret mounts
 covers:
   - Content/Data/CubeBlocks_HeavyTurretMounts.sbc
   - Content/Models/Cubes/large/*.mwm
+  - Content/Data/BlockTags.sbc
+  - Content/Data/Localization/*
   - Source/WeaponCoreArmor.cs
 ---
 
@@ -34,10 +36,13 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 - **Health:** the same as the vanilla heavy armor that would fill the space, one block of it swapped for a conveyor (owner, 2026-12-25: "tough as the same volume of heavy armor blocks", "one of them being conveyor"). The parts are exactly those blocks' parts, and `DeformationRatio` is heavy armor's 0.4, so crashes bend it no more than armor. They take full damage.
 - **Grinding:** quick, because Kharak's parts order and times took "way too long to grind down to non-functional" (owner, 2026-12-25). Three quarters of the plates go on after the conveyor parts, and the block stops working when they are off, at about a third of its health (owner, 2026-12-25: "its meant to take more hits before it stops working than average blocks"). The game uses one health line for grinding and damage, so those plates guard the conveyor from both. Grind time comes from `BuildTimeSeconds` and `DisassembleRatio`, whatever the health.
 - **Damage effects:** smoke and sound when the block stops working, and the explosion when it is destroyed, are the ones on Keen's platform conveyor (owner, 2026-12-25).
-- **Ports:** top and bottom only. There will be no version with more ports (owner, 2026-12-25).
+- **Ports:** top and bottom only. There will be no version with more ports (owner, 2026-12-25). They are Keen's plain `detector_conveyorline_N` ports, which only pass items. With `detector_conveyor_N`, aiming at one offered an inventory the block doesn't have, and anyone could open the ship's terminal there, since a block with no computer has no owner.
 - **Sizes:** more are unlikely. The mounts were made for Kharak first (owner, 2026-12-25).
 - **G-menu:** the end of Keen's weapons row on the home page (owner, 2026-12-25: "responsibly placed in the G menu and not just dumped at the top"), and the four tabs that list Keen's platform conveyor. Kharak also keeps its mount with the weapons.
-- **Progression:** a cargo container unlocks both, as it does Keen's conveyors.
+- **Keen's platform conveyor is the yardstick** (owner, 2026-12-25: "I want feature parity"), by data files alone: "I want to avoid custom scripts in the mod". `WeaponCoreArmor.cs` is the one exception he kept.
+- **Block limit:** both count toward a world's Conveyor Blocks limit. `BlockTags.sbc` names the group with TypeId `Conveyor`, because the game matches it by SubtypeId and Keen's own TypeId would replace Keen's list.
+- **Languages:** names and descriptions in every language the game has, in `Content/Data/Localization`. The game reads them through `{LOC:...}`; English is the fallback. AI tools translated them, using Keen's words for turret and conveyor.
+- **Progression:** a cargo container unlocks both, as it does Keen's conveyors. Building one unlocks nothing further, unlike Keen's: that needs a script or a copy of Keen's whole group.
 - **Assembler:** both are in the Large Blocks tab, so a player can queue a mount's parts at once (owner, 2026-12-25).
 - **WeaponCore:** `WeaponCoreArmor.cs` lists both blocks as heavy armor (owner, 2026-12-25). WeaponCore recognises armor by block name, and these names don't match, so a gun's heavy armor bonus or penalty would miss them. It adds no extra resistance. The script holds only the two message fields it needs, not the full CoreParts template.
 
@@ -47,6 +52,7 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 | --- | --- | --- |
 | Triangles, near model | 8,945 | 20,628 |
 | Triangles, distance models | 5,672 / 3,492 / 1,332 | 9,943 / 4,296 / 3,721 |
+| Distance models | 3 on the finished block and on every build stage | the same |
 | Conveyor ports | top and bottom centre | top and bottom centre |
 | Collision | one box | one box |
 

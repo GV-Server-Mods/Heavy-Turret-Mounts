@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <!-- Counts the mounts toward a world's Conveyor Blocks limit, as Keen's platform conveyor does. The game matches the group by SubtypeId.
+         The TypeId is Conveyor on purpose: with Keen's CubeBlockTagDefinition this would replace Keen's own list. -->
+    <BlockTags>
+        <BlockTag>
+            <Id>
+                <TypeId>Conveyor</TypeId>
+                <SubtypeId>ConveyorBlocks</SubtypeId>
+            </Id>
+            <DisplayName>DisplayName_BlockGroup_ConveyorBlocks</DisplayName>
+            <Blocks>
+                <Block Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_3x3x1" />
+                <Block Type="MyObjectBuilder_Conveyor" Subtype="GVK_HeavyTurretMount_5x5x1" />
+            </Blocks>
+        </BlockTag>
+    </BlockTags>
+</Definitions>

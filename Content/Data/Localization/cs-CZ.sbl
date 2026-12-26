@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MyObjectBuilder_Localization xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>745001</Id>
+  <Language>cs-CZ</Language>
+  <Context>Common</Context>
+  <ResourceName>Common</ResourceName>
+  <Default>false</Default>
+  <ResXName>cs-CZ.resx</ResXName>
+  <Entries />
+</MyObjectBuilder_Localization>

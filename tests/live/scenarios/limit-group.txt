@@ -1,0 +1,6 @@
+# both mounts count toward the same block limit as Keen's platform conveyor, and Keen's own blocks are still in that group.
+build m GVK_HeavyTurretMount_5x5x1 GVK_HeavyTurretMount_3x3x1 LargeBlockStructural_PlatformConveyor LargeBlockConveyor
+expect m/LargeBlockStructural_PlatformConveyor limit.group=ConveyorBlocks
+expect m/LargeBlockConveyor limit.group=ConveyorBlocks
+expect m/GVK_HeavyTurretMount_3x3x1 limit.group=ConveyorBlocks
+expect m/GVK_HeavyTurretMount_5x5x1 limit.group=ConveyorBlocks

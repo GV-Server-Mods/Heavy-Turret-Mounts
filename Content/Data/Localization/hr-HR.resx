@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="DisplayName_GVK_HeavyTurretMount_3x3x1" xml:space="preserve">
+    <value>Postolje teške kupole 3x3</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMount_5x5x1" xml:space="preserve">
+    <value>Postolje teške kupole 5x5</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMounts" xml:space="preserve">
+    <value>Postolja teških kupola</value>
+  </data>
+  <data name="Description_GVK_HeavyTurretMount" xml:space="preserve">
+    <value>Oklopljeno postolje za tešku kupolu. Veliki konvejerski priključak gore i jedan dolje provode streljivo kroz njega.</value>
+  </data>
+</root>

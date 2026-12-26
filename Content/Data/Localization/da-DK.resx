@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="DisplayName_GVK_HeavyTurretMount_3x3x1" xml:space="preserve">
+    <value>Sokkel til tungt tårn 3x3</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMount_5x5x1" xml:space="preserve">
+    <value>Sokkel til tungt tårn 5x5</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMounts" xml:space="preserve">
+    <value>Sokler til tunge tårne</value>
+  </data>
+  <data name="Description_GVK_HeavyTurretMount" xml:space="preserve">
+    <value>Pansret sokkel til et tungt tårn. En stor transportbåndsport i toppen og en i bunden fører ammunition igennem.</value>
+  </data>
+</root>

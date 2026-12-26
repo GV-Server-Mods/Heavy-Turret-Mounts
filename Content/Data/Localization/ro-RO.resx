@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="DisplayName_GVK_HeavyTurretMount_3x3x1" xml:space="preserve">
+    <value>Suport pentru turelă grea 3x3</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMount_5x5x1" xml:space="preserve">
+    <value>Suport pentru turelă grea 5x5</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMounts" xml:space="preserve">
+    <value>Suporturi pentru turele grele</value>
+  </data>
+  <data name="Description_GVK_HeavyTurretMount" xml:space="preserve">
+    <value>Suport blindat pentru o turelă grea. Un port mare de transportor sus și unul jos trec muniția prin el.</value>
+  </data>
+</root>

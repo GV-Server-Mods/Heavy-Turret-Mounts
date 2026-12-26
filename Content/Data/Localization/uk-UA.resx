@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="DisplayName_GVK_HeavyTurretMount_3x3x1" xml:space="preserve">
+    <value>Основа важкої турелі 3x3</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMount_5x5x1" xml:space="preserve">
+    <value>Основа важкої турелі 5x5</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMounts" xml:space="preserve">
+    <value>Основи важких турелей</value>
+  </data>
+  <data name="Description_GVK_HeavyTurretMount" xml:space="preserve">
+    <value>Броньована основа для важкої турелі. Великі конвеєрні порти зверху та знизу пропускають крізь неї боєприпаси.</value>
+  </data>
+</root>

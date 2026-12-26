@@ -2,15 +2,16 @@
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <!-- Parts: vanilla heavy armor for every cell but one, plus one vanilla conveyor. Three quarters of the plates come after the conveyor parts, so the block works until they are off.
          GVK_Weapons carries the 3x3 id with Kharak's own values: load one mod or the other. -->
+    <!-- The names and descriptions are in Localization, one file pair per game language; English is the fallback. -->
     <CubeBlocks>
         <Definition>
             <Id>
                 <TypeId>Conveyor</TypeId>
                 <SubtypeId>GVK_HeavyTurretMount_3x3x1</SubtypeId>
             </Id>
-            <DisplayName>Heavy Turret Mount 3x3</DisplayName>
+            <DisplayName>{LOC:DisplayName_GVK_HeavyTurretMount_3x3x1}</DisplayName>
             <Icon>Textures\GUI\Icons\Cubes\GVK_HeavyTurretMount_3x3x1.dds</Icon>
-            <Description>Armored 3x3 base for a heavy turret. A large conveyor port on the top and one on the bottom carry ammo through it.</Description>
+            <Description>{LOC:Description_GVK_HeavyTurretMount}</Description>
             <CubeSize>Large</CubeSize>
             <BlockTopology>TriangleMesh</BlockTopology>
             <Size x="3" y="1" z="3" />
@@ -48,6 +49,7 @@
             <DisassembleRatio>1.5</DisassembleRatio>
             <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
             <DamagedSound>ParticleHeavyMech</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
             <DestroyEffect>BlockDestroyed_Large</DestroyEffect>
             <DestroySound>PoofExplosionCat3</DestroySound>
             <PCU>10</PCU>
@@ -58,9 +60,9 @@
                 <TypeId>Conveyor</TypeId>
                 <SubtypeId>GVK_HeavyTurretMount_5x5x1</SubtypeId>
             </Id>
-            <DisplayName>Heavy Turret Mount 5x5</DisplayName>
+            <DisplayName>{LOC:DisplayName_GVK_HeavyTurretMount_5x5x1}</DisplayName>
             <Icon>Textures\GUI\Icons\Cubes\GVK_HeavyTurretMount_5x5x1.dds</Icon>
-            <Description>Armored 5x5 base for a heavy turret. A large conveyor port on the top and one on the bottom carry ammo through it.</Description>
+            <Description>{LOC:Description_GVK_HeavyTurretMount}</Description>
             <CubeSize>Large</CubeSize>
             <BlockTopology>TriangleMesh</BlockTopology>
             <Size x="5" y="1" z="5" />
@@ -98,6 +100,7 @@
             <DisassembleRatio>1.5</DisassembleRatio>
             <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
             <DamagedSound>ParticleHeavyMech</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
             <DestroyEffect>BlockDestroyed_Large</DestroyEffect>
             <DestroySound>PoofExplosionCat3</DestroySound>
             <PCU>10</PCU>

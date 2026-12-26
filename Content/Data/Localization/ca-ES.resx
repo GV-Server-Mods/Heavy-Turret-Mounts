@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="DisplayName_GVK_HeavyTurretMount_3x3x1" xml:space="preserve">
+    <value>Base per a torreta pesada 3x3</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMount_5x5x1" xml:space="preserve">
+    <value>Base per a torreta pesada 5x5</value>
+  </data>
+  <data name="DisplayName_GVK_HeavyTurretMounts" xml:space="preserve">
+    <value>Bases per a torretes pesades</value>
+  </data>
+  <data name="Description_GVK_HeavyTurretMount" xml:space="preserve">
+    <value>Base blindada per a una torreta pesada. Un port de transportador gran a dalt i un altre a baix hi fan passar la munició.</value>
+  </data>
+</root>
