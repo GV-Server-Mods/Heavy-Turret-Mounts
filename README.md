@@ -29,6 +29,7 @@ Please don't reupload this mod, whole or in part. If you think you have a strong
 
 - `Content/`: the block definitions, translations, models and icons.
 - `Source/WeaponCoreArmor.cs`: tells WeaponCore the mounts are heavy armor.
+- `Source/HeavyTurretMounts/`: the Blender files of both mounts.
 - `Docs/`: the design doc, and the Workshop description and pictures.
 - `tests/`: the setk engine tests, and a check of the translated names.
 
