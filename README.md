@@ -11,7 +11,7 @@ Both sizes share one icon in the G-menu's Large Blocks tab; scroll on it to chan
 
 ## Philosophy
 
-- **Tough as armor.** A mount has the parts and health of the vanilla heavy armor that would fill its space, with one block swapped for a conveyor. It stops passing items once it loses about 45% of its health.
+- **Tough as armor.** A mount has the parts and health of the vanilla heavy armor that would fill its space, with one block swapped for a conveyor. It stops passing items once it loses about two thirds of its health.
 - **Vanilla parts.** Any world already has the components, and the models use the game's own textures, so paint and skins work.
 - **Nothing replaced.** The mod adds two blocks and changes none.
 

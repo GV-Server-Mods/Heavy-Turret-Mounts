@@ -29,7 +29,7 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 - **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
 - **No label text:** the owner turned down "TURRET INTERFACE".
 - **Health:** the same as the vanilla heavy armor that would fill the space, one block of it swapped for a conveyor (owner, 2026-12-25: "tough as the same volume of heavy armor blocks", "one of them being conveyor"). The parts are exactly those blocks' parts, and `DeformationRatio` is heavy armor's 0.4, so crashes bend it no more than armor. They take full damage.
-- **Grinding:** quick, because Kharak's parts order and times took "way too long to grind down to non-functional" (owner, 2026-12-25). Half the plates go on after the conveyor parts, and the block stops working when they are off. The game uses one health line for grinding and damage, so that half also guards the conveyor under fire. Grind time comes from `BuildTimeSeconds` and `DisassembleRatio`, whatever the health.
+- **Grinding:** quick, because Kharak's parts order and times took "way too long to grind down to non-functional" (owner, 2026-12-25). Three quarters of the plates go on after the conveyor parts, and the block stops working when they are off, at about a third of its health (owner, 2026-12-25: "its meant to take more hits before it stops working than average blocks"). The game uses one health line for grinding and damage, so those plates guard the conveyor from both. Grind time comes from `BuildTimeSeconds` and `DisassembleRatio`, whatever the health.
 
 ## Values that matter
 
@@ -43,8 +43,8 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 | | 3x3x1 | 5x5x1 | Keen's 5x5 platform conveyor |
 | --- | --- | --- | --- |
 | Health | 133,740 | 397,740 | 52,500 |
-| Damage that stops it | 60,040 | 180,040 | 10,030 |
-| Basic grinder at 1x, to stop it / to remove it | 18 s / 41 s | 51 s / 113 s | 5 s / 25 s |
+| Damage that stops it | 90,040 | 270,040 | 10,030 |
+| Basic grinder at 1x, to stop it / to remove it | 27 s / 41 s | 76 s / 113 s | 5 s / 25 s |
 
 ## Known limits
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-    <!-- Parts: vanilla heavy armor for every cell but one, plus one vanilla conveyor. Half the plates come after the conveyor parts, so the block stops working once they are off.
+    <!-- Parts: vanilla heavy armor for every cell but one, plus one vanilla conveyor. Three quarters of the plates come after the conveyor parts, so the block works until they are off.
          GVK_Weapons carries the 3x3 id with Kharak's own values: load one mod or the other. -->
     <CubeBlocks>
         <Definition>
@@ -17,13 +17,13 @@
             <ModelOffset x="0" y="0" z="0" />
             <Model>Models\Cubes\large\GVK_HeavyTurretMount_3x3x1.mwm</Model>
             <Components>
-                <Component Subtype="SteelPlate" Count="600" />
+                <Component Subtype="SteelPlate" Count="300" />
                 <Component Subtype="MetalGrid" Count="400" />
                 <Component Subtype="InteriorPlate" Count="20" />
                 <Component Subtype="Construction" Count="30" />
                 <Component Subtype="SmallTube" Count="20" />
                 <Component Subtype="Motor" Count="6" />
-                <Component Subtype="SteelPlate" Count="600" />
+                <Component Subtype="SteelPlate" Count="900" />
             </Components>
             <CriticalComponent Subtype="Motor" Index="0" />
             <MountPoints>
@@ -63,13 +63,13 @@
             <ModelOffset x="0" y="0" z="0" />
             <Model>Models\Cubes\large\GVK_HeavyTurretMount_5x5x1.mwm</Model>
             <Components>
-                <Component Subtype="SteelPlate" Count="1800" />
+                <Component Subtype="SteelPlate" Count="900" />
                 <Component Subtype="MetalGrid" Count="1200" />
                 <Component Subtype="InteriorPlate" Count="20" />
                 <Component Subtype="Construction" Count="30" />
                 <Component Subtype="SmallTube" Count="20" />
                 <Component Subtype="Motor" Count="6" />
-                <Component Subtype="SteelPlate" Count="1800" />
+                <Component Subtype="SteelPlate" Count="2700" />
             </Components>
             <CriticalComponent Subtype="Motor" Index="0" />
             <MountPoints>
