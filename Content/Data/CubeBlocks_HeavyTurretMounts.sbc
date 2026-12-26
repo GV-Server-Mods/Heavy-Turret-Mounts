@@ -46,6 +46,10 @@
             <EdgeType>Heavy</EdgeType>
             <BuildTimeSeconds>54</BuildTimeSeconds>
             <DisassembleRatio>1.5</DisassembleRatio>
+            <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
+            <DamagedSound>ParticleHeavyMech</DamagedSound>
+            <DestroyEffect>BlockDestroyed_Large</DestroyEffect>
+            <DestroySound>PoofExplosionCat3</DestroySound>
             <PCU>10</PCU>
             <IsAirTight>true</IsAirTight>
         </Definition>
@@ -92,6 +96,10 @@
             <EdgeType>Heavy</EdgeType>
             <BuildTimeSeconds>150</BuildTimeSeconds>
             <DisassembleRatio>1.5</DisassembleRatio>
+            <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
+            <DamagedSound>ParticleHeavyMech</DamagedSound>
+            <DestroyEffect>BlockDestroyed_Large</DestroyEffect>
+            <DestroySound>PoofExplosionCat3</DestroySound>
             <PCU>10</PCU>
             <IsAirTight>true</IsAirTight>
         </Definition>

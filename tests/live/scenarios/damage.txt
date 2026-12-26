@@ -1,0 +1,22 @@
+# a mount works until about two thirds of its health is gone (90,040 and 270,040 damage), then stops; smoke starts at the same point. At zero it is destroyed.
+set world GameMode=Survival
+build a Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 at=here+0,40,0 noplate pin
+damage a/@0,0,0 88000
+wait 1
+expect a/@0,0,0 functional=true
+damage a/@0,0,0 3000
+wait 1
+expect a/@0,0,0 functional=false
+damage a/@0,0,0 60000
+wait 1
+expect a exists=false
+build b Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 at=here+30,40,0 noplate pin
+damage b/@0,0,0 268000
+wait 1
+expect b/@0,0,0 functional=true
+damage b/@0,0,0 3000
+wait 1
+expect b/@0,0,0 functional=false
+damage b/@0,0,0 200000
+wait 1
+expect b exists=false

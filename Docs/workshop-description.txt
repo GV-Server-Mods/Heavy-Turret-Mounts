@@ -21,7 +21,7 @@ The tie-down loops are decoration.
 [*][b]Are there ports on the sides?[/b] No, only on the top and bottom.
 [*][b]Is there a small-grid version?[/b] No.
 [*][b]Is it stronger than plain heavy armor?[/b] It costs about the same and has about the same total health, but it is one block. Fire at one spot has to wear down the whole mount, not one armor cube. When the mount does break, the whole base goes at once.
-[*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. Weld it back up and it works again.
+[*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. It starts to smoke at the same moment. Weld it back up and it works again.
 [*][b]Which turret is in the picture?[/b] Keen's Artillery Turret Type II, from a paid DLC. You don't need it for this mod.
 [*][b]Is that whole platform the mod?[/b] No. The mount is the square with the tie-down loops. The rest is the game's own Structural Platform.
 [/list]
