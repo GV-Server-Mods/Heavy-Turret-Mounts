@@ -1,4 +1,6 @@
 Two armored turret bases for large grids, 3x3 and 5x5, with the conveyor line running through the middle.
+[h2]Play on GV: Deserts of Kharak[/h2]
+These mounts come from our server, a PvPvE survival server on the desert planet Kharak. Resources are scarce: build rovers and aircraft, scrap wrecks, trade, and fight NPCs and other players. Season 11 is on the way. [url=https://discord.gg/G3Rbq8mzwa]Join our Discord[/url] to hear when it opens.
 [h2]Why use one?[/h2]
 A turret is only as good as the block under it. An ordinary conveyor block stops working after about 450 damage, and then the turret runs dry or breaks off the ship. Many builders put an assembler under the turret instead, because it carries ammo and is tougher, but it stops after about 2,000.
 
@@ -24,7 +26,7 @@ Both are fully integrated with vanilla features: build stages, LODs on the finis
 [*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. It starts to smoke at the same moment.
 [/list]
 [h2]For server owners[/h2]
-I made these for the GV: Deserts of Kharak server first and foremost, and figured other servers would like to use them too.
+I made these for Kharak first and foremost, and figured other servers would like to use them too.
 
 The mod needs no other mod or DLC. It adds two blocks and changes nothing else. Both count toward the Conveyor Blocks limit if your world uses block limits. If you run WeaponCore, its guns treat the mounts as heavy armor.
 
