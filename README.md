@@ -7,7 +7,7 @@ Two armored bases for large-grid turrets, 3x3 and 5x5, each one block high, with
 | Heavy Turret Mount 3x3 | 133,740 | 1,200 | 54 s |
 | Heavy Turret Mount 5x5 | 397,740 | 3,600 | 150 s |
 
-Both sizes share one icon in the G-menu, at the end of the weapons row; scroll on it to change size.
+Both sizes are one block variant group in the G-menu, at the end of the weapons row.
 
 ## Philosophy
 

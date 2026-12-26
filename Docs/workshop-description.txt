@@ -10,8 +10,7 @@ These mounts are built for the job. They give the turret a solid surface that wo
 [*][b]Heavy Turret Mount 3x3[/b]: 3x3x1 blocks, 1,200 steel plates and 400 metal grids, 26.9 t.
 [*][b]Heavy Turret Mount 5x5[/b]: 5x5x1 blocks, 3,600 steel plates and 1,200 metal grids, 79.7 t, with tie-down loops, access panels and corner marks that frame a 3x3 turret.
 [/list]
-Both share one icon in the G-menu, next to the turrets. It is also in the Large Blocks, Non-armor, Logistics and Structure tabs. Scroll on it to change size.
-In worlds with progression, build a cargo container to unlock them, as with other conveyor blocks. The assembler's Large Blocks tab lists both, so you can queue all the parts at once.
+Both are fully integrated with vanilla features: build stages, LODs on the finished block and every build stage, block variant groups, G-menu categories, assembler recipes, progression research, block limits and damage effects.
 
 [h2]What they do[/h2]
 [list]
@@ -21,7 +20,6 @@ In worlds with progression, build a cargo container to unlock them, as with othe
 [*][b]Take paint.[/b] They use the game's own textures, so colors and skins work.
 [*][b]Speak your language.[/b] The block names and descriptions follow the game's language setting. If a translation reads badly, tell me and I'll fix it.
 [/list]
-The tie-down loops are decoration.
 
 [h2]Questions[/h2]
 [list]
