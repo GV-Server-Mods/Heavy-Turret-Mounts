@@ -25,7 +25,7 @@ The tie-down loops are decoration.
 [h2]Questions[/h2]
 [list]
 [*][b]Will you add a version with more conveyor ports?[/b] No. The ports are on the top and bottom only, and that won't change.
-[*][b]Is there a small-grid version?[/b] No.
+[*][b]Will you add more sizes?[/b] Probably not. There is no small-grid version either.
 [*][b]Is it stronger than plain heavy armor?[/b] It costs about the same and has about the same total health, but it is one block. Fire at one spot has to wear down the whole mount, not one armor cube. When the mount does break, the whole base goes at once.
 [*][b]When does it stop feeding the turret?[/b] After it loses about two thirds of its health. It starts to smoke at the same moment. Weld it back up and it works again.
 [*][b]Which turret is in the picture?[/b] Keen's Artillery Turret Type II, from a paid DLC. You don't need it for this mod.
@@ -33,10 +33,17 @@ The tie-down loops are decoration.
 [/list]
 
 [h2]For server owners[/h2]
+I made these for the GV: Deserts of Kharak server first and foremost, and figured other servers would like to use them too.
+
 The mod needs no other mod or DLC. It adds two blocks and changes nothing else. If you run WeaponCore, its guns treat the mounts as heavy armor.
+
+To change the cost, health or anything else, use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356]ModAdjusterV2[/url]. The block IDs are Conveyor/GVK_HeavyTurretMount_3x3x1 and Conveyor/GVK_HeavyTurretMount_5x5x1.
+
+[h2]Reuploads[/h2]
+Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first; you need my permission. ModAdjusterV2 covers tweaks without one.
 
 [h2]About AI tools[/h2]
 The design is mine: I set the look, picked and reworked the details, and decided the balance. AI tools helped me carry it out: modeling in Blender, writing the data files and the script, and testing. There are no AI-generated images or textures in the mod. It uses the game's own textures, and the pictures are in-game screenshots.
 
 [h2]Credits[/h2]
-Made by Mike Dude for the GV: Deserts of Kharak server. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.
+Made by Mike Dude. The side framing and conveyor ports are built from Keen Software House's Structural Platform blocks.

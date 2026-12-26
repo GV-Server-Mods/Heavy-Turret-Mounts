@@ -18,7 +18,11 @@ Both sizes share one icon in the G-menu, at the end of the weapons row; scroll o
 
 ## For server owners
 
-The mod needs no other mod. With WeaponCore loaded, one small script tells it to treat the mounts as heavy armor; without WeaponCore the script does nothing. The block IDs are fixed (`Conveyor/GVK_HeavyTurretMount_3x3x1` and `Conveyor/GVK_HeavyTurretMount_5x5x1`), so ships and blueprints survive updates. A ModAdjuster patch can change cost or health.
+The mod needs no other mod. With WeaponCore loaded, one small script tells it to treat the mounts as heavy armor; without WeaponCore the script does nothing. The block IDs are fixed (`Conveyor/GVK_HeavyTurretMount_3x3x1` and `Conveyor/GVK_HeavyTurretMount_5x5x1`), so ships and blueprints survive updates. To change cost, health or other values, use [ModAdjusterV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356).
+
+## Reuploads
+
+Please don't reupload this mod, whole or in part. If you think you have a strong reason to, ask me first; you need my permission.
 
 ## Folder map
 
