@@ -1,0 +1,5 @@
+# Where every model in Content/Models comes from; a check reads this on each pull request.
+# Format: https://github.com/GV-Server-Mods/.github/tree/main/model-sources
+
+Cubes/large/GVK_HeavyTurretMount_3x3x1 = Source/HeavyTurretMounts/heavy-turret-mount-3x3.blend
+Cubes/large/GVK_HeavyTurretMount_5x5x1 = Source/HeavyTurretMounts/heavy-turret-mount-5x5.blend
