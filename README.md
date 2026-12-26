@@ -23,7 +23,7 @@ The mod needs no other mod. With WeaponCore loaded, one small script tells it to
 
 - `Content/`: the block definitions, models and icons.
 - `Source/WeaponCoreArmor.cs`: tells WeaponCore the mounts are heavy armor.
-- `Docs/`: the design doc and the Workshop description.
+- `Docs/`: the design doc, and the Workshop description and pictures.
 - `tests/`: the setk engine tests.
 
 ## Design docs

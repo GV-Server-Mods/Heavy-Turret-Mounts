@@ -34,7 +34,7 @@ The look is frozen (owner, 2026-12-25): ask before changing a shape. Edit the `.
 
 ## Tests
 
-`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, and pass items between the top and bottom ports only. `tests/weaponcore/setk.ini` loads the mod together with WeaponCore; run it after changing `WeaponCoreArmor.cs`.
+`setk test` builds the mod, lints it and runs `tests/live/scenarios`: both blocks load, weld through their stages, and pass items between the top and bottom ports only. `tests/weaponcore/setk.ini` loads the mod with WeaponCore and shoots both mounts to check they take heavy armor damage; run it after changing `WeaponCoreArmor.cs`.
 
 ## Design and reference files
 

@@ -1,0 +1,44 @@
+# WeaponCore treats both mounts as heavy armor. Its Interior Turret rounds do 30 damage, times 0.1 against heavy armor
+# (Coreparts/Definitions/AmmoTypes.cs, InteriorAmmo), so a 50-round magazine costs heavy armor 150 health and any other block 1,500.
+# The turret aims at the decoy and battery behind each target, so the target takes the rounds.
+# integrity is in percent of the block's health.
+set player rep:SPRT=-1000
+# an ordinary block, to show the turret's full damage
+build gctl LargeBlockBatteryBlock InteriorTurret/LargeInteriorTurret at=here
+set gctl owner=player:None
+set gctl/Interior OnOff=false
+set gctl/Interior item:AmmoMagazine/RapidFireAutomaticRifleGun_Mag_50rd=1
+build tctl LargeBlockLargeContainer@0,0,0 LargeDecoy@1,0,-1 LargeBlockBatteryBlock@0,0,-1 at=gctl/Interior+0,5,-60 noplate
+set tctl owner=pirate
+set gctl/Interior OnOff=true
+until gctl/Interior detail~"No ammo available" within=40
+wait 1
+expect tctl/@0,0,0 integrity=85.342
+remove gctl
+remove tctl
+# 3x3
+build g3 LargeBlockBatteryBlock InteriorTurret/LargeInteriorTurret at=here
+set g3 owner=player:None
+set g3/Interior OnOff=false
+set g3/Interior item:AmmoMagazine/RapidFireAutomaticRifleGun_Mag_50rd=1
+build t3 Conveyor/GVK_HeavyTurretMount_3x3x1@0,0,0 LargeDecoy@1,0,-1 LargeBlockBatteryBlock@0,0,-1 at=g3/Interior+0,5,-60 noplate
+set t3 owner=pirate
+set g3/Interior OnOff=true
+until g3/Interior detail~"No ammo available" within=40
+wait 1
+expect t3/@0,0,0 integrity=99.888
+remove g3
+remove t3
+# 5x5
+build g5 LargeBlockBatteryBlock InteriorTurret/LargeInteriorTurret at=here
+set g5 owner=player:None
+set g5/Interior OnOff=false
+set g5/Interior item:AmmoMagazine/RapidFireAutomaticRifleGun_Mag_50rd=1
+build t5 Conveyor/GVK_HeavyTurretMount_5x5x1@0,0,0 LargeDecoy@2,0,-1 LargeBlockBatteryBlock@1,0,-1 at=g5/Interior+0,5,-60 noplate
+set t5 owner=pirate
+set g5/Interior OnOff=true
+until g5/Interior detail~"No ammo available" within=40
+wait 1
+expect t5/@0,0,0 integrity=99.962
+remove g5
+remove t5
