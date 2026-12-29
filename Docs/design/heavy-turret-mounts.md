@@ -10,7 +10,7 @@ covers:
 
 # Heavy turret mounts
 
-Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family: the same side framing, trough, deck seams and conveyor port. Look frozen by the owner on 2026-12-25.
+Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family: the same side framing, trough, deck seams and conveyor port. Look frozen by the owner on 2026-12-25; the corner plates changed at the owner's request on 2026-12-29.
 
 ![Both mounts](heavy-turret-mounts/both.jpg)
 ![5x5 underside](heavy-turret-mounts/5x5-underside.jpg)
@@ -32,6 +32,8 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 
 - **Sides:** braces run at 45 degrees and are 479 mm wide on both sizes. That is 35% wider than Keen's Structural Platform braces, so the mounts look tougher (owner). The 5x5 gets more bays, never stretched ones.
 - **Troughs:** 35 mm deep on both sizes, with painted walls and dark floors. The 5x5 adds a second trough round the port, wide enough that a 1x1 block on the port doesn't overhang it.
+- **Corners:** the corner plate is Keen's Structural Platform one, line for line (owner, 2026-12-29: "match keen's seam better"). The seam meets the block's edge 0.98 m from the corner, runs straight for 0.35 m, then cuts across at 45 degrees with rounded bends, so four blocks meeting at a corner complete Keen's octagon. Five bolts sit where Keen's do, the seam carries on down the rim's side, and it clears the trough by 88 mm. Top and underside are the same.
+- **Rim joint:** the rim meets the dark band in a flush joint under one panel line, dark on the band and paintable on the rim. On the 5x5's top it runs unbroken between the tie-down loops and turns the corners on a mitre (owner, 2026-12-29).
 - **5x5 top:** 12 tie-down loops on the edge, over the brace joints; yellow corner marks that frame a centred 3x3 turret; two access panels that are seam lines, hinges and a handle. The loops are decoration.
 - **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
 - **No label text:** the owner turned down "TURRET INTERFACE".
@@ -53,8 +55,8 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 
 | | 3x3x1 | 5x5x1 |
 | --- | --- | --- |
-| Triangles, near model | 8,945 | 20,628 |
-| Triangles, distance models | 5,672 / 3,492 / 1,332 | 9,943 / 4,296 / 3,721 |
+| Triangles, near model | 9,214 | 21,042 |
+| Triangles, distance models | 5,644 / 3,480 / 1,332 | 10,109 / 4,296 / 3,721 |
 | Distance models | 3 on the finished block and on every build stage | the same |
 | Conveyor ports | top and bottom centre | top and bottom centre |
 | Collision | one box | one box |
