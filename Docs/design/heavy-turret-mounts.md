@@ -27,7 +27,7 @@ Outside git, in `C:\Users\blayl\source\reference\GVK_Weapons\heavy-turret-mount-
 - `export/`: the retired build scripts, plus the check scripts.
 - `concept/`: the owner's concept picture for the 5x5 deck.
 
-Export the 5x5 with `flush_export.py -- --sbc none`, which runs se-dev-blender's `export_scenes.py` and lays the side lines on the metal (a plain export leaves them 6 mm off); the 3x3 takes the plain export. Then run `python side_line_check.py 6.25 <5x5 models>`, which fails when a side line floats or sinks. The block definitions are kept by hand.
+Export both with `flush_export.py -- --sbc none`, which runs se-dev-blender's `export_scenes.py` and lays the side lines on the metal (a plain export leaves them 6 mm off on the 5x5 and 3 mm on the 3x3). Then run `python side_line_check.py 6.25 <5x5 models>` and `3.75 <3x3 models>`, which fails when a side line floats or sinks. The block definitions are kept by hand.
 
 ## Decisions
 
@@ -57,7 +57,7 @@ Export the 5x5 with `flush_export.py -- --sbc none`, which runs se-dev-blender's
 | | 3x3x1 | 5x5x1 |
 | --- | --- | --- |
 | Triangles, near model | 9,214 | 20,964 |
-| Triangles, distance models | 5,644 / 3,480 / 1,332 | 9,909 / 4,296 / 3,721 |
+| Triangles, distance models | 5,508 / 3,344 / 1,332 | 9,909 / 4,296 / 3,721 |
 | Distance models | 3 on the finished block and on every build stage | the same |
 | Conveyor ports | top and bottom centre | top and bottom centre |
 | Collision | one box | one box |
