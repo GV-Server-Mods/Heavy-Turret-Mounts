@@ -21,19 +21,20 @@ Two large-grid bases for heavy turrets, 3x3x1 and 5x5x1. They read as one family
 
 In `Source/HeavyTurretMounts/`:
 - `heavy-turret-mount-5x5.blend` and `heavy-turret-mount-3x3.blend`: the models as exported.
+- `flush_export.py` and `side_line_check.py`: the 5x5's export and its check.
 
 Outside git, in `C:\Users\blayl\source\reference\GVK_Weapons\heavy-turret-mount-5x5\`:
 - `export/`: the retired build scripts, plus the check scripts.
 - `concept/`: the owner's concept picture for the 5x5 deck.
 
-Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block definitions are kept by hand.
+Export the 5x5 with `flush_export.py -- --sbc none`, which runs se-dev-blender's `export_scenes.py` and lays the side lines on the metal (a plain export leaves them 6 mm off); the 3x3 takes the plain export. Then run `python side_line_check.py 6.25 <5x5 models>`, which fails when a side line floats or sinks. The block definitions are kept by hand.
 
 ## Decisions
 
 - **Sides:** braces run at 45 degrees and are 479 mm wide on both sizes. That is 35% wider than Keen's Structural Platform braces, so the mounts look tougher (owner). The 5x5 gets more bays, never stretched ones.
 - **Troughs:** 35 mm deep on both sizes, with painted walls and dark floors. The 5x5 adds a second trough round the port, wide enough that a 1x1 block on the port doesn't overhang it.
 - **Corners:** the corner plate is Keen's Structural Platform one, line for line (owner, 2026-12-29: "match keen's seam better"). The seam meets the block's edge 0.98 m from the corner, runs straight for 0.35 m, then cuts across at 45 degrees with rounded bends, so four blocks meeting at a corner complete Keen's octagon. Five bolts sit where Keen's do, the seam carries on down the rim's side, and it clears the trough by 88 mm. Top and underside are the same.
-- **Rim joint:** the rim meets the dark band in a flush joint under one panel line, dark on the band and paintable on the rim. On the 5x5's top it runs unbroken between the tie-down loops and turns the corners on a mitre (owner, 2026-12-29). The groove 0.36 m from it, top and bottom, closes round each corner with one flat piece across the bevel, as Keen's does.
+- **Rim joint:** the rim meets the dark band in a flush joint under one panel line, dark on the band and paintable on the rim. On the 5x5's top it runs unbroken between the tie-down loops and turns the corners on a mitre (owner, 2026-12-29). The groove 0.36 m from it, top and bottom, closes round each corner with one flat piece across the bevel, as Keen's does. On the 5x5 the lines lie on the metal itself, as on Keen's platform (owner, 2026-12-29: a gap reads as floating); its first distance model has square corners in place of the 10 mm bevel.
 - **5x5 top:** 12 tie-down loops on the edge, over the brace joints; yellow corner marks that frame a centred 3x3 turret; two access panels that are seam lines, hinges and a handle. The loops are decoration.
 - **5x5 underside:** the same seams, vents and port ring, without loops, yellow marks, access panels, red marks or stencils (owner: "the bottom side will look cleaner"). Its trough gaps stand over the side grooves.
 - **No label text:** the owner turned down "TURRET INTERFACE".
@@ -55,8 +56,8 @@ Export with se-dev-blender's `export_scenes.py` and `--sbc none`; the block defi
 
 | | 3x3x1 | 5x5x1 |
 | --- | --- | --- |
-| Triangles, near model | 9,214 | 21,026 |
-| Triangles, distance models | 5,644 / 3,480 / 1,332 | 10,125 / 4,296 / 3,721 |
+| Triangles, near model | 9,214 | 20,964 |
+| Triangles, distance models | 5,644 / 3,480 / 1,332 | 9,909 / 4,296 / 3,721 |
 | Distance models | 3 on the finished block and on every build stage | the same |
 | Conveyor ports | top and bottom centre | top and bottom centre |
 | Collision | one box | one box |
